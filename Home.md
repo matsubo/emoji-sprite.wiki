@@ -6,12 +6,13 @@ This project aims that web developer can easily convert existing Japanese mobile
 
 ## Spec
 
-*Size and color
-** width:16px
-** height:16px
-** 256 colors
-*Support only NTT DoCoMo basic and extended emoji.
-*Gif animation with transparent.
+* Size
+    * width:16px
+    * height:16px
+* 256 colors
+* File size : currently 64.098 kb
+* Support only NTT DoCoMo basic and extended emoji.
+* Gif animation with transparent.
 
 ## sample coding
 
