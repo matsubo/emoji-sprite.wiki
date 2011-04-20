@@ -23,10 +23,12 @@ This project aims that web developer can easily convert existing Japanese mobile
 ## screenshot
 ![emoji css sprite](https://img.skitch.com/20110420-dn7a3pq1dt2qw4tcurks45iatn.png)
 
-## Future work
+## Issues
 
-developing on fork is welcomed! please let me know to merge your work.
+Fork is welcomed! please let me know if you want to be merged.
 
+* Brush up emoji sprite image. Especially, animated face icons.
+    * https://github.com/matsubo/emoji-sprite/blob/master/lib/emoji-sprite/emoji.gif
 * Support ezweb, softbank original emoji.
 * Build CSS Compression tool.
 * Create CSS generator.
