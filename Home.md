@@ -38,7 +38,7 @@ Fork is welcomed! please let me know if you want to be merged.
 Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)
 [[http://creativecommons.org/licenses/by-sa/3.0/]]
 
-## Copyright
+## Attribution
 
 This project is created upon TypePad Emoji Icon project.
 [[http://start.typepad.jp/typecast/]]
