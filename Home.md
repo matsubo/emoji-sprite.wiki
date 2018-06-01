@@ -21,7 +21,7 @@ This project aims that web developer can easily convert existing Japanese mobile
 
 
 ## screenshot
-![emoji css sprite](https://img.skitch.com/20110420-dn7a3pq1dt2qw4tcurks45iatn.png)
+![emoji css sprite](http://labs.gree.jp/blog/wp-content/uploads/2011/04/emoji-sprite.png)
 
 ## Issues
 
